@@ -1,0 +1,167 @@
+.props-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.prop-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.prop-field label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #555;
+}
+
+.prop-field input[type="text"],
+.prop-field input[type="url"],
+.prop-field input[type="number"],
+.prop-field select {
+  padding: 6px 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 13px;
+  width: 100%;
+}
+
+.prop-field input[type="range"] {
+  width: 100%;
+}
+
+.prop-field input[type="color"] {
+  width: 40px;
+  height: 28px;
+  padding: 2px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.prop-color {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+.prop-richtext {
+  min-height: 80px;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 13px;
+  line-height: 1.4;
+  outline: none;
+}
+
+.prop-richtext p {
+  margin: 0 0 0.6em 0;
+}
+
+.prop-richtext p:last-child {
+  margin-bottom: 0;
+}
+
+.prop-richtext:focus {
+  border-color: #0078d4;
+}
+
+.richtext-toolbar {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 4px;
+}
+
+.rt-btn {
+  padding: 3px 8px;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  background: #fafafa;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.rt-btn:hover {
+  background: #e8e8e8;
+}
+
+.btn-small {
+  padding: 3px 8px;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  background: #fff;
+  font-size: 12px;
+}
+
+.btn-small:hover {
+  background: #f0f0f0;
+}
+
+.btn-small.btn-danger {
+  color: #d32f2f;
+  border-color: #d32f2f;
+}
+
+.social-row select {
+  padding: 4px;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  font-size: 12px;
+}
+
+.social-row input {
+  padding: 4px 6px;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  font-size: 12px;
+}
+
+/* Preview modal */
+.preview-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.preview-modal {
+  background: #fff;
+  border-radius: 8px;
+  width: 90vw;
+  max-width: 700px;
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.preview-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid #ddd;
+  font-weight: 600;
+}
+
+.preview-header button {
+  padding: 4px 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.preview-header button:hover {
+  background: #f0f0f0;
+}
+
+.preview-iframe {
+  flex: 1;
+  border: none;
+  width: 100%;
+}

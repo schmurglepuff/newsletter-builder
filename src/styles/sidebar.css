@@ -1,0 +1,43 @@
+.sidebar-block {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  margin-bottom: 6px;
+  background: #fafafa;
+  cursor: grab;
+  user-select: none;
+  transition: background 0.15s, box-shadow 0.15s;
+  font-size: 13px;
+}
+
+.sidebar-block:hover {
+  background: #eef4ff;
+  border-color: #b3d4fc;
+}
+
+.sidebar-block:active {
+  cursor: grabbing;
+}
+
+.sidebar-block .block-icon {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e8e8e8;
+  border-radius: 3px;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.sortable-ghost {
+  opacity: 0.4;
+}
+
+.sortable-chosen {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
